@@ -236,8 +236,8 @@
     </div>
 
     <script type="text/javascript" src="{{asset('js/ol.js')}}"></script>
-    <script type="text/javascript" src="{{asset('js/layer1.geojson')}}"></script>
-    <script type="text/javascript" src="{{asset('js/layer2.geojson')}}"></script>
+    <script type="text/javascript" src="{{asset('js/layer1.json')}}"></script>
+    <script type="text/javascript" src="{{asset('js/layer2.json')}}"></script>
     <script type="text/javascript" src="//code.jquery.com/jquery-2.1.1.min.js"></script>
     <script type="text/javascript" src="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
     <script type="text/javascript" src="{{asset('js/custom.js')}}"></script>
